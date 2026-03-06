@@ -2,3 +2,10 @@
 
 
 ## [WindTurbine Class](https://github.com/robert-csu/CIS-320-Wind-Turbine/wiki/WindTurbine-class)
+## [Turbine class]()
+## [Servo class]()
+## [LightSensor class]()
+## [UltraSonicSensor class]()
+## [IRReader class]()
+## [Relay class]()
+## [LED class]()
