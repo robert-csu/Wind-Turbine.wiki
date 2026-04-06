@@ -5,8 +5,6 @@
 ## [Turbine class](https://github.com/robert-csu/CIS-320-Wind-Turbine/wiki/Turbine-class)
 ## [Servo class](https://github.com/robert-csu/CIS-320-Wind-Turbine/wiki/Servo-class)
 ## [LightSensor class](https://github.com/robert-csu/CIS-320-Wind-Turbine/wiki/LightSensor-class)
-## [UltraSonicSensor class](https://github.com/robert-csu/CIS-320-Wind-Turbine/wiki/UltraSonicSensor-class)
 ## [IRReader class](https://github.com/robert-csu/CIS-320-Wind-Turbine/wiki/IRReader-class)
-## [Relay class](https://github.com/robert-csu/CIS-320-Wind-Turbine/wiki/Relay-class)
 ## [LED class](https://github.com/robert-csu/CIS-320-Wind-Turbine/wiki/LED-class)
 
