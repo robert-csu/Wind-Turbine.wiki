@@ -1,6 +1,5 @@
-<img width="1511" height="1137" alt="WindTurbine drawio" src="https://github.com/user-attachments/assets/9661f8f2-d3bc-4f6e-90ed-11cfa9abad66" />
 
-
+<img width="4743" height="4790" alt="Animal Classification Model-2026-04-06-202654" src="https://github.com/user-attachments/assets/0c0e9823-fae6-4f3d-835b-f1d7c0dd18bb" />
 ## [WindTurbine Class](https://github.com/robert-csu/CIS-320-Wind-Turbine/wiki/WindTurbine-class)
 ## [Turbine class](https://github.com/robert-csu/CIS-320-Wind-Turbine/wiki/Turbine-class)
 ## [Servo class](https://github.com/robert-csu/CIS-320-Wind-Turbine/wiki/Servo-class)
